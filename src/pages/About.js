@@ -57,7 +57,7 @@ const About = () => {
                     className="resume-button"
                     target="_blank"
                     rel="noopener noreferrer"
-                    href="assets/Suriya_Prakash_MERN_Stack_Resume.pdf"
+                    href="assets/Suriya_Prakash_Full_Stack_Engineer_Resume.pdf"
                   >
                     <span>See My Resume</span>
                     <FiDownload />
